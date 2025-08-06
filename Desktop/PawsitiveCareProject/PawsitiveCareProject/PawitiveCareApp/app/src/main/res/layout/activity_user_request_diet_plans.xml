@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".USER.UserRequestDietPlans">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/light_gray">
+
+        <!-- Toolbar Section -->
+        <RelativeLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/gr"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Request Diet Plan"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:fontFamily="@font/luxurious_roman"
+                android:layout_marginStart="10dp"
+                android:layout_centerVertical="true"/>
+        </RelativeLayout>
+
+        <!-- Select Pet -->
+        <Spinner
+            android:id="@+id/spinner_pet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/edittext"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:hint="Select Pet"/>
+
+        <!-- Current Diet Plan -->
+        <EditText
+            android:id="@+id/et_current_diet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Current Diet Plan"
+            android:layout_marginRight="20dp"
+            android:textColorHint="@color/black"
+            android:layout_marginLeft="20dp"
+            android:textColor="@color/black"/>
+
+        <!-- Allergies -->
+        <EditText
+            android:id="@+id/et_allergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Allergies (if any)"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"/>
+
+        <!-- Diet Preferences -->
+        <EditText
+            android:id="@+id/diet_preference"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:textColorHint="@color/black"
+            android:hint="Diet Preference"/>
+
+        <!-- Dietary Concerns -->
+        <EditText
+            android:id="@+id/et_diet_concerns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:textColorHint="@color/black"
+            android:hint="Dietary Concerns (e.g., weight, digestion)"
+            android:textColor="@color/black"/>
+
+        <!-- Additional Notes -->
+        <EditText
+            android:id="@+id/et_additional_notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:hint="Additional Notes (optional)"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:inputType="textMultiLine"/>
+
+
+        <!-- Submit Request Button -->
+        <Button
+            android:id="@+id/btn_submit_request"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="@color/gr"
+            android:fontFamily="@font/luxurious_roman"
+            android:padding="10dp"
+            android:text="Send Request"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,201 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".ADMIN.AddDietPlans">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/gr"
+            android:padding="10dp"
+            android:id="@+id/toolbar">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DIET PLANS"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:fontFamily="@font/luxurious_roman"
+                android:layout_marginStart="10dp"
+                android:layout_centerVertical="true"/>
+
+        </RelativeLayout>
+
+        <!-- Plan Name -->
+        <EditText
+            android:id="@+id/plan_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Plan Name"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Pet Type -->
+        <Spinner
+            android:id="@+id/pet_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Age Group -->
+        <Spinner
+            android:id="@+id/age_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Weight Range -->
+        <EditText
+            android:id="@+id/weight_range"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Weight Range"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Multi-select Meal Schedule -->
+        <TextView
+            android:id="@+id/meal_schedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:text="Select Meal Schedule"
+            android:fontFamily="@font/luxurious_roman"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Food Type -->
+        <Spinner
+            android:id="@+id/food_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Ingredients -->
+        <EditText
+            android:id="@+id/ingredients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Ingredients"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Nutritional Values -->
+        <EditText
+            android:id="@+id/nutritional_values"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Nutritional Values"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Special Instructions -->
+        <EditText
+            android:id="@+id/special_instructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Special Instructions"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Diet Duration -->
+        <EditText
+            android:id="@+id/diet_duration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/edittext"
+            android:fontFamily="@font/luxurious_roman"
+            android:hint="Diet Duration"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black" />
+
+        <!-- Signup Button -->
+        <Button
+            android:id="@+id/btn"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/gr"
+            android:fontFamily="@font/luxurious_roman"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"
+            android:text="ADD PLAN"
+            android:layout_marginBottom="30dp"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

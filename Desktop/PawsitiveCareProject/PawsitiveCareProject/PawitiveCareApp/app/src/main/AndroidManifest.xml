@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logoooo"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@drawable/logoooo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PawsitiveCareApp"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".USER.DoctorAvailabilityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.DoctorViewDietplanRequestAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserViewMedicalReport"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewHealthAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.ViewHealthRecords"
+            android:exported="false" />
+        <activity
+            android:name=".USER.AddHealthRecords"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserRequestDietPlans"
+            android:exported="false" />
+
+        <receiver
+            android:name=".USER.ReminderWorker"
+            android:exported="false" />
+
+        <activity
+            android:name=".USER.ViewPetRemainders"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewRemainderAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.RemaindersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".USER.ViewPetDietPlans"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.AdoptionRequestDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewAdopReqAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.RequestAdoption"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewAdoptionAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewDietSuggestAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewAdoptionRequests"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewFeedbacks"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.AddAdoption"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.SuggestDietForPets"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.DoctorViewPetsAdap"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.UpdateDoctorProfile"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UpdateUserProfile"
+            android:exported="false" />
+        <activity
+            android:name=".ChatBot"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewAppointmentAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewAppointmentHistory"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewPetsAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewUsersPetDetails"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserPayDoctor"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewAppointmentAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.DoctorViewAppointmentAdap"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.ViewConsultationDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.DoctorViewRequestAdap"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.DoctorAddAppointment"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.DoctorViewReport"
+            android:exported="false" />
+        <activity
+            android:name=".DOCTOR.DoctorHome"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserRequestAppointment"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewDoctorsAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.ViewDoctorDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewDietPlansAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewDietPlans"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.AddDietPlans"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UpdatePetDetails"
+            android:exported="false" />
+        <activity
+            android:name=".USER.ViewPetDetails"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserAddPet"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.UserViewPetsAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewDoctorDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewDoctorsAdap"
+            android:exported="false" />
+        <activity
+            android:name=".USER.UserHome"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewDoctors"
+            android:exported="false" />
+        <activity
+            android:name=".ADAPTER.AdminViewUserAdap"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.AdminHome"
+            android:exported="false" />
+        <activity
+            android:name=".ADMIN.ViewUsers"
+            android:exported="false" />
+        <activity
+            android:name=".Options"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="true" />
+        <activity
+            android:name=".USER.UserRegister"
+            android:exported="true" />
+        <activity
+            android:name=".DOCTOR.DoctorRegister"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+    </application>
+
+</manifest>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ADAPTER.AdminViewDietPlansAdap">
+
+    <!-- Card for Diet Plan -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/white"
+        android:foreground="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Plan Name -->
+            <TextView
+                android:id="@+id/plan_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plan Name: Healthy Weight Loss"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/gr"
+                android:paddingBottom="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/lightg"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Pet Type -->
+            <TextView
+                android:id="@+id/pet_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pet Type: Dog"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Age Group -->
+            <TextView
+                android:id="@+id/age_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Age Group: Adult"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Weight Range -->
+            <TextView
+                android:id="@+id/weight_range"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Weight Range: 20-30 kg"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Meal Schedule -->
+            <TextView
+                android:id="@+id/meal_schedule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Meal Schedule: Morning, Evening"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Food Type -->
+            <TextView
+                android:id="@+id/food_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Food Type: Dry Food"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Ingredients -->
+            <TextView
+                android:id="@+id/ingredients"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ingredients: Chicken, Rice, Carrots"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Duration -->
+            <TextView
+                android:id="@+id/duration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Duration: 4 Weeks"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Nutritional Values -->
+            <TextView
+                android:id="@+id/nutritional_values"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nutritional Values: Protein 35g, Carbs 25g, Fat 15g"
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+            <!-- Special Instructions -->
+            <TextView
+                android:id="@+id/special_instructions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Instructions: Avoid feeding at night and ensure fresh water is available."
+                android:textSize="16sp"
+                android:fontFamily="@font/luxurious_roman"
+                android:textColor="@color/darkgray"
+                android:paddingBottom="8dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

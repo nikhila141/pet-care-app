@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".USER.RemaindersActivity">
+
+    <!-- Toolbar Section -->
+    <RelativeLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/gr"
+        android:padding="10dp">
+
+        <!-- Title Text -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADD REMINDERS"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:fontFamily="@font/luxurious_roman"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="10dp" />
+
+    </RelativeLayout>
+
+    <!-- Reminder Type Field -->
+    <EditText
+        android:id="@+id/reminder_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginRight="30dp"
+        android:background="@drawable/edittext"
+        android:hint="Reminder Type (e.g., Vaccination)"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black" />
+
+    <Spinner
+        android:id="@+id/pet_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:padding="3dp"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/luxurious_roman"
+        android:background="@drawable/edittext"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black" />
+
+    <!-- Date Field -->
+    <EditText
+        android:id="@+id/reminder_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="30dp"
+        android:background="@drawable/edittext"
+        android:hint="Date (e.g., DD/MM/YYYY)"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="10dp"
+        android:inputType="date"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black" />
+
+    <!-- Time Field -->
+    <EditText
+        android:id="@+id/reminder_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="30dp"
+        android:background="@drawable/edittext"
+        android:hint="Time (e.g., HH:MM AM/PM)"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="10dp"
+        android:inputType="time"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black" />
+
+    <!-- Additional Notes Field -->
+    <EditText
+        android:id="@+id/additional_notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="30dp"
+        android:background="@drawable/edittext"
+        android:hint="Additional Notes (Optional)"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="10dp"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:gravity="top|start"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black" />
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/remai"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:backgroundTint="@color/gr"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="10dp"
+        android:text="Set Reminder"
+        android:textColor="@color/white" />
+
+</LinearLayout>

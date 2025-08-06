@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/lightg"
+    tools:context=".ADAPTER.UserViewPetsAdap">
+
+    <!-- Card View with Reduced Size -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/white">
+
+    <!-- Inner Layout for Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:orientation="vertical">
+
+    <!-- Circular Image Card with Smaller Size -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="50dp"
+        app:cardElevation="6dp">
+
+    <ImageView
+        android:id="@+id/pet_im"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/card_background" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Text Information Layout with Compact Design -->
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Pet Name -->
+    <TextView
+        android:id="@+id/pet_na"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/luxurious_roman"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="6dp"
+        android:text="Pet Name" />
+
+    <!-- Species -->
+    <TextView
+        android:id="@+id/pet_sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/luxurious_roman"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="4dp"
+        android:text="Species" />
+
+    <!-- Breed -->
+    <TextView
+        android:id="@+id/pet_br"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/luxurious_roman"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="4dp"
+        android:text="Breed" />
+
+    <!-- Gender -->
+    <TextView
+        android:id="@+id/pet_ge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/luxurious_roman"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="8dp"
+        android:text="Gender" />
+
+    <!-- Buttons Layout with Less Space -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:layout_marginTop="6dp">
+
+    <!-- DETAILS Button -->
+    <Button
+        android:id="@+id/view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/gr"
+        android:fontFamily="@font/luxurious_roman"
+        android:padding="8dp"
+        android:text="DETAILS"
+        android:layout_gravity="center"
+        android:textColor="@color/white"
+        android:textAllCaps="false" />
+
+<!--    &lt;!&ndash; View Diet Plan Button &ndash;&gt;-->
+<!--    <Button-->
+<!--        android:id="@+id/dietpln"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginLeft="12dp"-->
+<!--        android:backgroundTint="@color/gr"-->
+<!--        android:fontFamily="@font/luxurious_roman"-->
+<!--        android:padding="8dp"-->
+<!--        android:text="DIET PLAN"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textAllCaps="false" />-->
+        </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

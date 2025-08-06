@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_home"
+        android:title="Home"
+        android:icon="@drawable/ic_home_black_24dp"/>
+    <item
+        android:id="@+id/action_addpet"
+        android:title="My Pets"
+        android:icon="@drawable/addpet"/>
+    <item
+        android:id="@+id/action_doctor"
+        android:title="Doctors"
+        android:icon="@drawable/doc"/>
+    <item
+        android:id="@+id/action_appoin"
+        android:title="Appointments"
+        android:icon="@drawable/schdule"/>
+<!--    <item-->
+<!--        android:id="@+id/action_adop"-->
+<!--        android:title="Adoption"-->
+<!--        android:icon="@drawable/adoption"/>-->
+    <item
+        android:id="@+id/action_profile"
+        android:title="MY Profile"
+        android:icon="@drawable/profile"/>
+</menu>

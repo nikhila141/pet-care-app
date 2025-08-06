@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    tools:context=".ADAPTER.UserViewRemainderAdap">
+
+    <!-- Reminder Notification Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/remainderCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardElevation="6dp"
+        app:cardCornerRadius="15dp"
+        android:background="@android:color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header Section: Icon & Reminder Type -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+<!--                &lt;!&ndash; Icon &ndash;&gt;-->
+<!--                <ImageView-->
+<!--                    android:id="@+id/reminderIcon"-->
+<!--                    android:layout_width="30dp"-->
+<!--                    android:layout_height="30dp"-->
+<!--                    android:src="@drawable/notificatn"-->
+<!--                    android:contentDescription="Reminder Icon"-->
+<!--                    app:tint="@android:color/holo_blue_dark"/>-->
+
+                <!-- Reminder Type -->
+                <TextView
+                    android:id="@+id/notification_reminder_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📌 Reminder Type: Vaccination"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/green"
+                    android:layout_marginStart="12dp"/>
+
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@android:color/darker_gray"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Pet Name -->
+            <TextView
+                android:id="@+id/notification_pet_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🐾 Pet Name: Bella"
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp"/>
+
+            <!-- Date and Time Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp">
+
+                <!-- Reminder Date -->
+                <TextView
+                    android:id="@+id/notification_reminder_date"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="📅 Date: 2024-10-25"
+                    android:textSize="14sp"
+                    android:textColor="@android:color/darker_gray"
+                    android:layout_weight="1"/>
+
+                <!-- Reminder Time -->
+                <TextView
+                    android:id="@+id/notification_reminder_time"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="⏰ Time: 10:00 AM"
+                    android:textSize="14sp"
+                    android:textColor="@android:color/darker_gray"
+                    android:gravity="end"
+                    android:layout_weight="1"/>
+
+            </LinearLayout>
+
+            <!-- Notes Section -->
+            <TextView
+                android:id="@+id/notification_notes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📝 Notes: Take the pet to the vet for vaccination."
+                android:textSize="14sp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:paddingStart="4dp"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

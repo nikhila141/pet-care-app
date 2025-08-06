@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".USER.AddHealthRecords">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/light_gray">
+
+        <!-- Toolbar Section -->
+        <RelativeLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/gr"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HEALTH RECORDS"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:fontFamily="@font/luxurious_roman"
+                android:layout_marginStart="10dp"
+                android:layout_centerVertical="true"/>
+        </RelativeLayout>
+
+        <!-- Select Pet -->
+        <Spinner
+            android:id="@+id/petn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:background="@drawable/edittext"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:hint="Select Pet"/>
+
+        <!-- Breed -->
+        <EditText
+            android:id="@+id/et_breed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Breed"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"/>
+
+        <!-- Age -->
+        <EditText
+            android:id="@+id/et_age"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Age"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"/>
+
+        <!-- Last Check-Up Date -->
+        <EditText
+            android:id="@+id/checkup_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Last Check-Up Date"
+            android:inputType="date"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"/>
+
+            <TextView
+                android:id="@+id/tvSelectedPDF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:text=""
+                android:textColor="@color/black"/>
+
+            <!-- Upload Medical Report Button -->
+            <Button
+                android:id="@+id/medical_report"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/gr"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                android:text="Upload Medical Report"
+                android:textColor="@color/white"/>
+
+        <!-- Medical Conditions -->
+        <EditText
+            android:id="@+id/medical_conditions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext"
+            android:padding="10dp"
+            android:hint="Medical Conditions (if any)"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Submit Request Button -->
+        <Button
+            android:id="@+id/btnadd"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="@color/gr"
+            android:padding="10dp"
+            android:text="Add"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>
